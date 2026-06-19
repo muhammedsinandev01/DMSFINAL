@@ -53,7 +53,7 @@ export default function FinalCTASection({ onOpenConsultation }: FinalCTASectionP
           transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           className="text-4xl sm:text-6xl md:text-7xl font-display font-extrabold leading-none tracking-tight uppercase max-w-4xl text-white mb-8"
         >
-          Don't Wait To Enter The Media Industry.<br />
+          Don&apos;t Wait To Enter The Media Industry.<br />
           <span className="text-gradient-dock">Start Building Your Place In It.</span>
         </motion.h2>
 
